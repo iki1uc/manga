@@ -1,1 +1,14 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOOT</title><link rel="stylesheet" href="css/main.css"></head><body>
+<header><h1>BOOT</h1><div id="liveStatus" aria-live="polite" aria-label="Live Systemstatus">…</div></header>
+<main>
+<nav id="nav" class="navbar" aria-label="Hauptnavigation"><noscript><a href="01.boot.html">BOOT</a><a href="02.id.html">ID</a><a href="03.hbt.html">HBT</a><a href="04.pulse.html">PULSE</a></noscript></nav>
+<button id="back">← Zurück</button>
+<div class="card"><h2>01 BOOT</h2><p>Start · Navigation · Routing</p></div>
 
+<!-- AUTOMATISCHER PAGER: wird von js/page.js befüllt. KEIN Hand-Link mehr nötig. -->
+<div id="pager" class="pager"></div>
+</main>
+<!-- WICHTIG: KEIN type="module". Normale Scripts, sonst wieder CdnAliasUnresolved. -->
+<script src="js/config.js"></script><script src="js/nav.js"></script><script src="js/hbt.js"></script><script src="js/page.js"></script>
+</body></html>
